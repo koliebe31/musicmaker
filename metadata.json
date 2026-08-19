@@ -1,0 +1,6 @@
+{
+  "name": "제미나이 프롬프트 도우미 - 나만의 노래 만들기",
+  "description": "시니어 대상 스마트폰 AI 교육을 위한 원클릭 노래/이미지/립싱크 프롬프트 자동 생성 보조 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
